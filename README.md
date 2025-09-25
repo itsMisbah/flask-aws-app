@@ -1,7 +1,5 @@
 # Flask AWS Docker Deployment
 
-![Project Banner](https://via.placeholder.com/800x200.png?text=Flask+AWS+Docker+Deployment)
-
 ## 🚀 Project Overview
 This is a beginner-level **DevOps project** demonstrating the deployment of a **Python Flask application** using **Docker** on **AWS EC2**.  
 It covers containerization, cloud deployment, and basic Linux CLI commands.
